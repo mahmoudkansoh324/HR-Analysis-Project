@@ -45,5 +45,3 @@ Power BI لتصميم الـ Dashboard والـ Data Visualization
 تفعيل Stock Options للمستويات الوظيفية الأقل كأداة Retention طويلة المدى
 
 الحاجة اللي أكدتلي المشروع ده: الـ Attrition مش مشكلة واحدة، لكنه كذا مشكلة صغيرة متخبية جوه الـ average. لما تعمل Segmentation للبيانات، القصة الحقيقية بتظهر، وساعتها بس القرارات بتبقى مبنية على data مش على انطباع.
-
-#PowerBI #DataAnalytics #HRAnalytics #PeopleAnalytics #DataVisualization #DAX #PowerQuery #Attrition
